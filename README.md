@@ -316,25 +316,6 @@ The subnet and security group must belong to the same VPC for this launch config
 
 The Availability Zone may not have capacity, or your account may have reached an EC2 quota. Check the error details and your EC2 service quotas. Request a quota increase if required.
 
-## 11. Screenshots
-
-Save your own screenshots in this folder to document your lab:
-
-- `01-aws-cli-config.png` — AWS CLI identity and Region (hide account-sensitive details).
-- `02-ami-selection.png` — selected AMI and architecture.
-- `03-key-pairs.png` — key pair name (never show or upload private key material).
-- `04-security-group.png` — security group rules (hide any sensitive details).
-- `05-subnet.png` — subnet and VPC details.
-- `06-instance-running.png` — instance state and instance ID.
-- `07-timezone.png` — `timedatectl` showing the configured timezone.
-
-Do not include AWS access keys, secret keys, session tokens, `.pem` private keys, passwords, or other credentials in screenshots or commits.
-
-## 12. Important cost and cleanup reminder
-
-EC2 instances can incur charges while running, depending on the instance type, Region, operating system, storage, and other resources. Check current AWS pricing and Free Tier eligibility for your account before launching.
-
-When you finish the lab, stop or terminate instances you no longer need. Termination is destructive: it permanently removes the instance, and attached storage may also be deleted depending on its settings. Review the instance and volume settings before cleanup.
 
 ---
 
