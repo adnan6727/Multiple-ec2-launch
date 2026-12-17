@@ -187,35 +187,20 @@ A private subnet does not provide direct inbound internet access. Private instan
 
 Replace each `****` with your own value. The instance type below is an example; choose one that is available in your Region and compatible with the AMI architecture.
 
-```bash
+```bash ##THIS IS WHERE YOU CREATE THE INSTANCES 
 aws ec2 run-instances \
   --image-id **** \
   --instance-type t3.micro \
   --key-name **** \
   --security-group-ids **** \
   --subnet-id **** \
+
+##This is where you can increase the number of EC2 instances #####Note: This can increase your AWS bill.
   --count 1
 ```
 
 The command requests one EC2 instance. AWS may reject the request if your account quota, subnet IP capacity, Availability Zone capacity, permissions, or other launch requirements are not satisfied.
 
-### Launch multiple instances
-
-The `--count` parameter controls how many instances are requested. For example:
-
-```bash
---count 2
-```
-
-requests two instances, and:
-
-```bash
---count 5
-```
-
-requests five instances.
-
-Do not experiment with large counts such as 100 or 1,000 without checking quotas, costs, subnet IP capacity, and service capacity first. A large request can create significant charges. For learning, start with one or two instances and verify the result.
 
 ## 6. Set the timezone
 
